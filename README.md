@@ -1,5 +1,3 @@
-![License](https://img.shields.io/badge/license-MIT-yellow.svg)
-
 Fine-tunes **Qwen2.5-7B-Instruct** on the tau2-bench customer support benchmark using **GRPO** (Group Relative Policy Optimization) via HuggingFace TRL.
 
 The model is trained to output structured JSON tool-call sequences instead of conversational responses.
